@@ -1,0 +1,22 @@
+<!-- index.ejs -->
+<html>
+    <head>
+        <%= title%>
+    </head>
+  <body>
+    <div>
+        <a href="/new">
+            <button>New message</button>
+        </a>
+    </div>
+    <ul>
+        <% for (let i = 0; i < messages.length; i++) { %>
+            <li>
+                <span> <%= messages[i].text %> </span>
+                <span>sent by: <%= messages[i].user %></span>
+                <span>date: <%= messages[i].added %></span>
+            </li>
+        <% } %>
+    </ul>
+  </body>
+</html>
